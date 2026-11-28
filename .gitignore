@@ -1,0 +1,14 @@
+# Python / FastAPI
+backend/venv/
+backend/__pycache__/
+backend/contacts.db
+*.pyc
+
+# Flutter
+build/
+.dart_tool/
+
+# Éditeurs
+.idea/
+.vscode/
+*.iml
