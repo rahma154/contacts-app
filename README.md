@@ -6,15 +6,14 @@ relié à un backend **FastAPI** et à une base **SQLite**, exactement comme dan
 ```
 contacts-app/
 ├── backend/                  FastAPI (Python) + SQLAlchemy + SQLite + JWT  -> http://localhost:8000
-├── frontend/                 Flutter (Dart) : lib/ + pubspec.yaml
-└── alternative-springboot/   même backend écrit en Spring Boot (facultatif, non utilisé par le cours)
+└── frontend/                 Flutter (Dart) : lib/ + pubspec.yaml
 ```
 
 ---
 
 ## 1. Les choix techniques et leurs raisons
 
-### Pourquoi Flutter (et pas votre code React) ?
+### Pourquoi Flutter  ?
 Le cours que vous m'avez envoyé est un cours **Flutter** (18 étapes de TP, projet « Contacts »). Votre composant
 React ne peut pas être réutilisé tel quel dans Flutter. J'ai donc **gardé votre logique** (mêmes règles : email au bon
 format, mot de passe de 8 caractères minimum avec majuscule, chiffre et caractère spécial, mêmes messages d'erreur)
